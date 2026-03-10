@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { margin: 0; padding: 0; font-family: sans-serif; }
+  .header { display: flex; justify-content: space-between; align-items: center; width: 1206px; border: 1px solid red; padding: 0 60px; box-sizing: border-box; }
+  .left, .center, .right { flex: 1 1 0%; border: 1px solid blue; }
+  .left { display: flex; justify-content: flex-start; }
+  .center { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; row-gap: 2px; }
+  .right { display: flex; justify-content: flex-end; align-items: center; gap: 20px; }
+  .logo { width: 50px; height: 50px; background: black; }
+  .nav-item { white-space: nowrap; }
+  .btn { padding: 15px 24px; border: 2px solid black; border-radius: 9999px; white-space: nowrap; }
+</style>
+</head>
+<body>
+  <div class="header" style="width: 1206px; margin-bottom: 20px;">
+    <div class="left"><div class="logo"></div></div>
+    <div class="center">
+      <div class="nav-item">HOME</div>
+      <div class="nav-item">ABOUT</div>
+      <div class="nav-item">CONSULTATION</div>
+      <div class="nav-item">MEMBERSHIP</div>
+      <div class="nav-item">BLOG</div>
+    </div>
+    <div class="right">
+      <div>IG FB</div>
+      <div class="btn">BOOK A CALL</div>
+    </div>
+  </div>
+  <div class="header" style="width: 1060px;">
+    <div class="left"><div class="logo"></div></div>
+    <div class="center">
+      <div class="nav-item">HOME</div>
+      <div class="nav-item">ABOUT</div>
+      <div class="nav-item">CONSULTATION</div>
+      <div class="nav-item">MEMBERSHIP</div>
+      <div class="nav-item">BLOG</div>
+    </div>
+    <div class="right">
+      <div>IG FB</div>
+      <div class="btn">BOOK A CALL</div>
+    </div>
+  </div>
+</body>
+</html>
