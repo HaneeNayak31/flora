@@ -31,24 +31,24 @@ export default function Footer() {
   return (
     <footer 
       ref={footerRef}
-      className="bg-white relative px-16 md:px-32 lg:px-40 text-[#1a1a1a] overflow-hidden flex items-center"
+      className="bg-white relative px-8 sm:px-16 md:px-32 lg:px-40 text-[#1a1a1a] overflow-hidden flex items-center"
       style={{
         minHeight: '43vh',
-        paddingTop: '4.3vmax',
-        paddingBottom: '4.3vmax'
+        paddingTop: '3.5rem',
+        paddingBottom: '3.5rem'
       }}
     >
       <div className="max-w-[1500px] mx-auto w-full">
         
         {/* Main Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-y-12 gap-x-6 md:gap-x-12">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-y-12 md:gap-x-12">
           
           {/* Left Column (Brand & Tagline) */}
           <div className="md:col-span-5 flex flex-col items-start pt-2 animate-slide-up opacity-0 translate-y-10 transition-all duration-[800ms] ease-out" style={{ transitionDelay: '480ms' }}>
             <Link href="/" className="font-serif italic text-4xl md:text-[3rem] leading-none mb-6 font-light hover:opacity-75 transition-opacity duration-500 underline underline-offset-[6px] decoration-1 decoration-black">
               Della Flora
             </Link>
-            <p className="font-sans text-[15px] md:text-base leading-relaxed max-w-[350px] mb-10 text-black">
+            <p className="font-sans text-[15px] md:text-base leading-relaxed max-w-[350px] mb-8 text-black">
               Therapist, consultant, dog mom, and lover of all things botanical.
             </p>
             
@@ -67,39 +67,42 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Empty spacer column for layout padding */}
-          <div className="hidden md:block md:col-span-3"></div>
+          {/* Spacer Column */}
+          <div className="hidden md:block md:col-span-2"></div>
 
-          {/* Links Column 1 */}
-          <div className="md:col-span-2 flex flex-col gap-4 items-start md:items-start pt-6 mr-10 animate-slide-up opacity-0 translate-y-10 transition-all duration-[800ms] ease-out" style={{ transitionDelay: '515ms' }}>
-            <Link href="/about" className="font-serif italic text-2xl font-light hover:opacity-60 transition-opacity duration-300 underline underline-offset-[5px] decoration-1 decoration-black">
-              about
-            </Link>
-            <Link href="/consultation" className="font-serif italic text-2xl font-light hover:opacity-60 transition-opacity duration-300 underline underline-offset-[5px] decoration-1 decoration-black">
-              consultation
-            </Link>
-            <Link href="/membership" className="font-serif italic text-2xl font-light hover:opacity-60 transition-opacity duration-300 underline underline-offset-[5px] decoration-1 decoration-black">
-              membership
-            </Link>
-          </div>
+          {/* Links Section Container */}
+          <div className="md:col-span-5 grid grid-cols-2 gap-x-4 sm:gap-x-8 animate-slide-up opacity-0 translate-y-10 transition-all duration-[800ms] ease-out" style={{ transitionDelay: '515ms' }}>
+            {/* Links Column 1 */}
+            <div className="flex flex-col gap-4 items-start md:pt-6">
+              <Link href="/about" className="font-serif italic text-2xl font-light hover:opacity-60 transition-opacity duration-300 underline underline-offset-[5px] decoration-1 decoration-black">
+                about
+              </Link>
+              <Link href="/consultation" className="font-serif italic text-2xl font-light hover:opacity-60 transition-opacity duration-300 underline underline-offset-[5px] decoration-1 decoration-black">
+                consultation
+              </Link>
+              <Link href="/membership" className="font-serif italic text-2xl font-light hover:opacity-60 transition-opacity duration-300 underline underline-offset-[5px] decoration-1 decoration-black">
+                membership
+              </Link>
+            </div>
 
-          {/* Links Column 2 */}
-          <div className="md:col-span-2 flex flex-col gap-4 items-start md:items-start pt-6 animate-slide-up opacity-0 translate-y-10 transition-all duration-[800ms] ease-out" style={{ transitionDelay: '549ms' }}>
-            <Link href="/blog" className="font-serif italic text-2xl font-light hover:opacity-60 transition-opacity duration-300 underline underline-offset-[5px] decoration-1 decoration-black">
-              blog
-            </Link>
-            <Link href="/contact#newsletter" className="font-serif italic text-2xl font-light hover:opacity-60 transition-opacity duration-300 underline underline-offset-[5px] decoration-1 decoration-black">
-              newsletter
-            </Link>
-            <Link href="/contact" className="font-serif italic text-2xl font-light hover:opacity-60 transition-opacity duration-300 underline underline-offset-[5px] decoration-1 decoration-black">
-              contact
-            </Link>
+            {/* Links Column 2 */}
+            <div className="flex flex-col gap-4 items-start md:pt-6">
+              <Link href="/blog" className="font-serif italic text-2xl font-light hover:opacity-60 transition-opacity duration-300 underline underline-offset-[5px] decoration-1 decoration-black">
+                blog
+              </Link>
+              <Link href="/contact#newsletter" className="font-serif italic text-2xl font-light hover:opacity-60 transition-opacity duration-300 underline underline-offset-[5px] decoration-1 decoration-black">
+                newsletter
+              </Link>
+              <Link href="/contact" className="font-serif italic text-2xl font-light hover:opacity-60 transition-opacity duration-300 underline underline-offset-[5px] decoration-1 decoration-black">
+                contact
+              </Link>
+            </div>
           </div>
           
         </div>
 
         {/* Bottom Row - Copyright */}
-        <div className="mt-6 border-t border-transparent text-[14px] md:text-[14px] tracking-normal leading-[1.6] font-sans text-[#1a1a1a] font-normal animate-slide-up opacity-0 translate-y-10 transition-all duration-[800ms] ease-out" style={{ transitionDelay: '583ms' }}>
+        <div className="mt-16 border-t border-transparent text-[14px] md:text-[14px] tracking-normal leading-[1.6] font-sans text-[#1a1a1a] font-normal animate-slide-up opacity-0 translate-y-10 transition-all duration-[800ms] ease-out" style={{ transitionDelay: '583ms' }}>
           <p>
             © 2023 Your Business Name | <Link href="/privacy-policy" className="hover:opacity-60 transition-opacity underline underline-offset-[5px] decoration-black">Policies</Link><br/>
             Website Template: <a href="https://www.holdspacecreative.com" target="_blank" rel="noopener noreferrer" className="hover:opacity-60 transition-opacity underline underline-offset-[5px] decoration-black">Hold Space Creative</a> | Photos: <a href="https://www.pexels.com/@spring-toan-323886/" target="_blank" rel="noopener noreferrer" className="hover:opacity-60 transition-opacity underline underline-offset-[5px] decoration-black">Spring Toan</a>

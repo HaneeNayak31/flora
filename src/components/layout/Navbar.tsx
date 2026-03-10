@@ -35,7 +35,7 @@ export default function Navbar() {
 
   return (
     <>
-      <header className={`absolute top-0 w-full z-50 flex items-center justify-between px-9 md:px-15 py-12 font-aileron text-[13.4px] tracking-[0.14em] font-medium leading-none select-none transition-colors duration-300 ${isMenuOpen ? 'text-[#171717]' : 'text-white'}`}>
+      <header className={`absolute top-0 w-full z-50 flex items-center justify-between px-9 md:px-15 py-11.5 font-aileron text-[13.4px] tracking-[0.14em] font-medium leading-none select-none transition-colors duration-300 ${isMenuOpen ? 'text-[#171717]' : 'text-white'}`}>
         
         {/* Left Menu / Logo */}
         <div className="flex flex-1 items-center justify-start z-50">
@@ -50,7 +50,7 @@ export default function Navbar() {
         </div>
         
         {/* Center Nav */}
-        <nav className="hidden lg:flex flex-1 items-center justify-center flex-wrap gap-x-3 lg:gap-x-5 gap-y-2 lg:gap-y-3 header-nav-list">
+        <nav className="hidden lg:flex flex-1 items-center justify-center flex-wrap gap-x-3 lg:gap-x-5.5 gap-y-2 lg:gap-y-3 header-nav-list">
           {navLinks.map((link, i) => {
             const isActive = pathname === link.href;
             return (
@@ -61,7 +61,7 @@ export default function Navbar() {
                 <Link 
                   href={link.href}
                   aria-current={isActive ? "page" : undefined}
-                  className={`hover:opacity-70 transition-all pt-[2px] pb-[4px] border-b text-[14px] tracking-tight animate-slide-in opacity-0 ${
+                  className={`hover:opacity-70 transition-all pt-[2px] pb-[4px] border-b text-[12.8px] tracking-tight animate-slide-in opacity-0 ${
                     isActive ? (isMenuOpen ? 'border-[#171717]' : 'border-white') : 'border-transparent'
                   }`}
                   style={{ 
@@ -81,7 +81,7 @@ export default function Navbar() {
         <div className="flex flex-1 items-center justify-end gap-5 z-50">
           <div className="hidden lg:flex items-center gap-5">
             <a href="http://instagram.com/holdspacecreative" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="hover:opacity-70 transition-opacity animate-slide-in opacity-0" style={{ animationDelay: '0.6s' }}>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                 <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
                 <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
                 <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
@@ -96,7 +96,7 @@ export default function Navbar() {
           
           <Link 
             href="/contact" 
-            className={`hidden lg:inline-block border border-2 rounded-full px-6 py-[15px] transition-colors duration-300 ml-1 whitespace-nowrap tracking-tight animate-slide-in opacity-0 ${
+            className={`hidden lg:inline-block border border-2 rounded-full px-7 py-[15px] transition-colors duration-300 ml-1 whitespace-nowrap tracking-tight animate-slide-in opacity-0 text-[15px] ${
               isMenuOpen 
                 ? 'border-[#171717] hover:bg-[#171717] hover:text-[#F0F0F0]' 
                 : 'border-white hover:bg-white hover:text-neutral-900'
@@ -134,7 +134,7 @@ export default function Navbar() {
         }`}
       >
         <div className="flex-1 flex flex-col items-center w-full px-9 pb-10 overflow-y-auto">
-          <nav className="flex flex-col items-center gap-6 mt-10 text-[#171717] font-aileron text-[24px] tracking-[0.05em] w-full max-w-[300px]">
+          <nav className="flex flex-col items-center gap-6 mt-10 text-[#171717] font-aileron text-[5px] tracking-[0.05em] w-full max-w-[300px]">
             {navLinks.map((link, i) => (
               <Link 
                 key={link.name} 
@@ -177,7 +177,7 @@ export default function Navbar() {
           >
             <Link 
               href="/contact" 
-              className="inline-block border border-2 border-[#171717] text-[#171717] rounded-full px-8 py-[15px] hover:bg-[#171717] hover:text-[#F0F0F0] transition-colors duration-300 font-aileron text-[13.4px] tracking-[0.14em]"
+              className="inline-block border border-2 border-[#171717] text-[#171717] rounded-full px-10 py-[15px] hover:bg-[#171717] hover:text-[#F0F0F0] transition-colors duration-300 font-aileron text-[14px] tracking-[0.14em]"
             >
               BOOK A CALL
             </Link>

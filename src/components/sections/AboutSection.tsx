@@ -16,10 +16,10 @@ export default function AboutSection() {
       </div>
 
       {/* Left Text Content */}
-      <div className="w-full md:w-[55%] lg:w-[65%] flex flex-col justify-center px-8 sm:px-12 md:pl-8 lg:pl-16 xl:pl-24 2xl:pl-32 pr-4 py-20 md:py-32 z-10 relative">
-        <p className="font-sans text-[12px] md:text-[14px] text-black tracking-[0.1em] mb-10 font-medium ml-2 md:ml-0">
-          02.
-        </p>
+      <div 
+        className="w-full md:w-[55%] lg:w-[65%] flex flex-col justify-center px-8 sm:px-12 md:pl-8 lg:pl-16 xl:pl-24 2xl:pl-32 pr-4 py-20 md:py-32 z-10 relative"
+        data-aos="fade-right"
+      >
         
         <h2 className="font-serif text-[3.5rem] sm:text-[4rem] md:text-[3.5rem] lg:text-[4.5rem] xl:text-[5.5rem] leading-[0.95] text-black tracking-tight mb-8">
           <em className="italic font-light">Kira Tirimacco</em>.
@@ -53,10 +53,14 @@ export default function AboutSection() {
         </div>
 
         {/* Arch Image Wrapper */}
-        <div className="relative w-[65%] sm:w-[50%] md:w-[95%] lg:w-[120%] xl:w-[110%] max-w-[350px] md:max-w-[300px] lg:max-w-[450px] z-20 
+        <div 
+          className="relative w-[65%] sm:w-[50%] md:w-[95%] lg:w-[120%] xl:w-[110%] max-w-[350px] md:max-w-[300px] lg:max-w-[450px] z-20 
                         -mb-16 sm:-mb-24 md:-mb-0      
                         md:-ml-0 md:-translate-x-4 lg:-ml-[60%] lg:-translate-x-0 xl:-ml-[50%]   
-                        drop-shadow-2xl">
+                        drop-shadow-2xl"
+          data-aos="fade-left"
+          data-aos-delay="200"
+        >
           
           <div className="relative w-full aspect-[1/1.4] sm:aspect-[1/1.5] md:aspect-[1/1.45] lg:aspect-[1/1.4] rounded-t-[1000px] overflow-hidden border-b-0">
             <Image 

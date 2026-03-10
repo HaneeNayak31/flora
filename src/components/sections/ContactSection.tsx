@@ -32,7 +32,10 @@ export default function ContactSection() {
         <div className="flex flex-col lg:flex-row items-stretch gap-0">
           
           {/* Left Column - Editorial Info Card */}
-          <div className="w-full lg:w-[45%] bg-flora-beige p-10 md:p-14 lg:p-20 rounded-tl-[80px] lg:rounded-tl-[120px] rounded-br-[80px] lg:rounded-br-[0px] shadow-[0_20px_50px_-15px_rgba(0,0,0,0.05)] flex flex-col justify-between relative overflow-hidden group">
+          <div 
+            className="w-full lg:w-[45%] bg-flora-beige p-10 md:p-14 lg:p-20 rounded-tl-[80px] lg:rounded-tl-[120px] rounded-br-[80px] lg:rounded-br-[0px] shadow-[0_20px_50px_-15px_rgba(0,0,0,0.05)] flex flex-col justify-between relative overflow-hidden group"
+            data-aos="fade-right"
+          >
             {/* Decorative floral icon top-right */}
             <div className="absolute top-10 right-10 text-[2rem] text-flora-blue/20 rotate-12 group-hover:rotate-45 transition-transform duration-700 select-none">✿</div>
             
@@ -90,7 +93,11 @@ export default function ContactSection() {
           </div>
 
           {/* Right Column - Editorial Form Component */}
-          <div className="w-full lg:w-[55%] bg-flora-blue p-10 md:p-14 lg:p-20 rounded-br-[80px] lg:rounded-br-[120px] rounded-tl-[80px] lg:rounded-tl-[0px] shadow-[0_30px_60px_-15px_rgba(103,136,159,0.3)] relative z-20 flex flex-col justify-center">
+          <div 
+            className="w-full lg:w-[55%] bg-flora-blue p-10 md:p-14 lg:p-20 rounded-br-[80px] lg:rounded-br-[120px] rounded-tl-[80px] lg:rounded-tl-[0px] shadow-[0_30px_60px_-15px_rgba(103,136,159,0.3)] relative z-20 flex flex-col justify-center"
+            data-aos="fade-left"
+            data-aos-delay="200"
+          >
             {/* Subtle background glow */}
             <div className="absolute bottom-0 left-0 w-64 h-64 bg-white/5 rounded-full -ml-32 -mb-32 blur-3xl select-none pointer-events-none"></div>
 

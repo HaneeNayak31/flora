@@ -11,21 +11,24 @@ export default function Hero() {
       }}
     >
 
-      <div className="z-10 flex flex-col items-center text-center px-4 w-full max-w-7xl mx-auto mt-14 md:mt-10">
-        <p className="text-[14px] md:text-[15px] tracking-normal uppercase mb-4 md:mb-6 font-sans text-white z-30 relative block font-medium">
+      <div 
+        className="z-10 flex flex-col items-center text-center px-4 w-full max-w-7xl mx-auto mt-10 md:mt-8"
+        data-aos="fade-up"
+      >
+        <p className="text-[14px] md:text-[15px] tracking-[0.10em] uppercase mb-4 md:mb-6 font-sans text-white z-30 relative block font-medium">
           STRATEGIC
         </p>
         
         <div className="relative w-full flex flex-col items-center justify-center">
           
           <h1 
-            className="font-serif text-[3.2rem] sm:text-[4.2rem] md:text-[5rem] lg:text-[5.8rem] xl:text-[7rem] text-white leading-[0.85] tracking-tight z-40 -mb-[10%] md:-mb-[12%] lg:-mb-[11%] relative drop-shadow-sm pointer-events-none" 
+            className="font-serif text-[3.2rem] sm:text-[4.2rem] md:text-[5rem] lg:text-[5.8rem] xl:text-[7rem] text-white leading-[0.85] tracking-tight z-40 -mb-[10%] md:-mb-[12%] lg:-mb-[8.8%] relative drop-shadow-sm pointer-events-none" 
           >
             business<br/>consulting
           </h1>
           
           <div 
-            className="relative w-[200px] h-[340px] sm:w-[260px] sm:h-[420px] md:w-[300px] md:h-[460px] lg:w-[340px] lg:h-[540px] xl:w-[380px] xl:h-[600px] z-20 pointer-events-none"
+            className="relative w-[200px] h-[300px] sm:w-[260px] sm:h-[420px] md:w-[300px] md:h-[300px] lg:w-[340px]  xl:w-[400px] xl:h-[580px] z-20 pointer-events-none"
             style={{ 
               overflow: 'hidden',
               WebkitMaskImage: '-webkit-radial-gradient(white, black)',
@@ -48,10 +51,20 @@ export default function Hero() {
           </h1>
           
         </div>
+        
+        <h2 
+          className="font-serif italic text-[1.1rem] md:text-[1.4rem] text-white/80 max-w-xl mx-auto mt-16 -mb-10 leading-relaxed z-30 relative"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          Expertly designed systems to help your practice flourish precisely how you envisioned.Expertly designed systems to help your practice flourish precisely how you envisioned.
+        </h2>
 
         <a 
           href="/contact" 
-          className="inline-flex items-center justify-center w-[160px] md:w-[170px] h-[45px] md:h-[48px] mt-20 sm:mt-16 md:mt-24 mb-15 md:mb-18 rounded-[50px] border-[1px] md:border-[1.5px] border-white text-white font-sans uppercase tracking-[0.1em] text-[13px] hover:bg-white hover:text-flora-blue transition-colors duration-300 font-medium z-30 relative"
+          className="inline-flex items-center justify-center w-[160px] md:w-[180px] h-[45px] md:h-[48px] mt-20 sm:mt-16 md:mt-30 mb-15 md:mb-18 rounded-[50px] border-[1px] md:border-[2px] border-white text-white font-sans uppercase text-[17px] hover:bg-white hover:text-flora-blue transition-colors duration-300 font-medium z-30 relative"
+          data-aos="fade-up"
+          data-aos-delay="400"
         >
           Book A Call
         </a>

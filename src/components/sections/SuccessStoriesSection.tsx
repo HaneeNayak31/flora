@@ -10,7 +10,10 @@ export default function SuccessStoriesSection() {
         <div className="flex flex-col lg:flex-row w-full gap-16 lg:gap-8 justify-between">
           
           {/* Left Side: Testimonial 1 */}
-          <div className="w-full lg:w-[50%] flex flex-col">
+          <div 
+            className="w-full lg:w-[50%] flex flex-col"
+            data-aos="fade-up"
+          >
             <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6 sm:gap-10 w-full">
               <div className="w-[180px] h-[180px] sm:w-[220px] sm:h-[220px] md:w-[200px] md:h-[200px] rounded-full overflow-hidden shrink-0 relative sm:mt-10 ">
                 <Image 
@@ -32,7 +35,11 @@ export default function SuccessStoriesSection() {
           </div>
 
           {/* Right Side: Title Block */}
-          <div className="w-full lg:w-[45%] flex flex-col pt-0 lg:pt-0 lg:pl-[5%]">
+          <div 
+            className="w-full lg:w-[45%] flex flex-col pt-0 lg:pt-0 lg:pl-[5%]"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
             <p className="font-sans text-[12px] md:text-[14px] text-black tracking-[0.2em] mb-4 uppercase">
               03.
             </p>
@@ -58,7 +65,10 @@ export default function SuccessStoriesSection() {
         </div>
 
         {/* Bottom Row: Testimonial 2 (Perfectly Centered) */}
-        <div className="w-full flex justify-center mt-32 sm:mt-40 lg:mt-52">
+        <div 
+          className="w-full flex justify-center mt-32 sm:mt-40 lg:mt-52"
+          data-aos="fade-up"
+        >
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-10 lg:gap-16 w-full max-w-[1000px]">
              <div className="flex flex-col-reverse sm:flex-row items-center justify-center gap-6 sm:gap-10 lg:gap-12 w-full lg:w-[100%]">
               <div className="pt-4 sm:pt-0 max-w-[90%] sm:max-w-[400px] lg:max-w-[480px] text-center sm:text-left">

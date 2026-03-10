@@ -7,7 +7,6 @@ export default function AboutSnippet() {
         {/* Section 01 */}
         <div className="flex flex-col md:flex-row items-center gap-12 md:gap-24">
           <div className="flex-1 order-2 md:order-1 flex flex-col justify-center">
-            <h3 className="text-sm font-sans tracking-widest text-neutral-500 mb-4">01.</h3>
             <h2 className="text-4xl md:text-5xl font-serif leading-tight mb-8">
               make a <span className="italic">bigger impact</span>
             </h2>

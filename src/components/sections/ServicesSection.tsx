@@ -40,9 +40,7 @@ export default function ServicesSection() {
       
       <div className="relative z-10 max-w-[1500px] mx-auto">
         <div className="text-center mb-16 md:mb-24 flex flex-col items-center">
-          <p className="font-sans text-[12px] md:text-[14px] text-black tracking-[0.2em] mb-4 uppercase font-medium">
-            05.
-          </p>
+          
           <h2 className="font-serif text-[3.5rem] sm:text-[4rem] md:text-[4.5rem] text-black tracking-tight leading-[0.95]">
             here's how <em className="italic font-light">I help.</em>
           </h2>
@@ -50,10 +48,12 @@ export default function ServicesSection() {
 
         {/* Services Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 xl:gap-10">
-          {services.map((service) => (
+          {services.map((service, index) => (
             <div
               key={service.id}
               className="group flex flex-col bg-flora-blue rounded-[40px] p-5 sm:p-6 lg:p-7 shadow-sm hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.1)] transition-all duration-500 ease-out hover:-translate-y-2 border border-black/5"
+              data-aos="fade-up"
+              data-aos-delay={index * 100}
             >
               {/* Image Container with aspect-[3/2] to reduce height and make card visually wider */}
               <div className="w-full relative aspect-[3/2] rounded-[30px] overflow-hidden mb-8">

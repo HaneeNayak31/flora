@@ -38,7 +38,10 @@ const testimonials = [
 export default function Testimonials() {
   return (
     <section className="bg-white py-24 md:py-32 overflow-hidden border-b border-flora-blue/5">
-      <div className="max-w-[1400px] mx-auto px-6 mb-16 text-center">
+      <div 
+        className="relative z-10 max-w-[1500px] mx-auto px-6 mb-16 text-center"
+        data-aos="fade-up"
+      >
         <h2 className="font-serif text-4xl md:text-5xl text-black">Testimonials</h2>
       </div>
 
@@ -52,7 +55,7 @@ export default function Testimonials() {
                 key={index}
                 className="flex-shrink-0 w-[300px] md:w-[380px] px-4"
               >
-                <div className="bg-white p-8 md:p-10 rounded-[24px] shadow-[0_15px_45px_-10px_rgba(0,0,0,0.06)] border border-neutral-50 h-full flex flex-col justify-between">
+                <div className="bg-white p-8 md:p-10 rounded-[24px] border border-2 border-flora-blue shadow-[0_15px_45px_-10px_rgba(0,0,0,0.06)] border border-neutral-50 h-full flex flex-col justify-between">
                   <div>
                     <div className="flex flex-col mb-6">
                       <span className="font-serif text-[1.4rem] text-black mb-1">{item.initials}</span>

@@ -72,11 +72,10 @@ export default function FaqsSection() {
 
       <div className="relative z-20 w-full max-w-[1400px] mx-auto flex flex-col lg:flex-row px-8 sm:px-12 md:px-16 lg:px-24 pt-10 lg:pt-18 pb-32 lg:pb-[250px] gap-16 lg:gap-8 justify-between">
         {/* Left Column */}
-        <div className="w-full lg:w-[60%] flex flex-col">
-          <p className="font-sans text-[12px] md:text-[14px] text-white tracking-[0.2em] mb-6 font-semibold uppercase">
-            04.
-          </p>
-
+        <div 
+          className="w-full lg:w-[60%] flex flex-col"
+          data-aos="fade-right"
+        >
           <h2 className="font-serif text-[2.5rem] md:text-[2.5rem] lg:text-[3.7rem] leading-[0.95] text-white tracking-tight mb-8">
             Your questions, <em className="italic font-light">answered.</em>
           </h2>
@@ -87,8 +86,12 @@ export default function FaqsSection() {
         </div>
 
         {/* Right Column - Accordion */}
-        <div className="w-full lg:w-[49%] xl:w-[38%] flex flex-col justify-center pt-8 lg:pt-30 mt-30">
-          <div className="w-full sm:w-[85%] md:w-[75%] lg:w-[100%] xl:max-w-[500px] 2xl:max-w-[550px] border-t-2 border-white/80 mt-20">
+        <div 
+          className="w-full lg:w-[49%] xl:w-[38%] flex flex-col justify-center pt-8 md:pt-15 lg:pt-30 mt-10 pb-20"
+          data-aos="fade-left"
+          data-aos-delay="200"
+        >
+          <div className="w-full sm:w-[85%] md:w-[75%] lg:w-[100%] xl:max-w-[500px] 2xl:max-w-[550px] border-t-2 border-white/80 md:mt-20 lg:mt-20 ">
             {accordionItems.map((item, index) => {
               const isOpen = openItems.includes(index);
               return (

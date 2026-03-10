@@ -96,6 +96,8 @@ export default function BlogSection({ posts = defaultPosts }: { posts?: BlogPost
               key={index}
               className={`group flex flex-col bg-white rounded-[40px] overflow-hidden border border-neutral-100 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] hover:shadow-[0_40px_80px_-20px_rgba(103,136,159,0.12)] transition-all duration-700 transform ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-20'}`}
               style={{ transitionDelay: `${index * 150}ms` }}
+              data-aos="fade-up"
+              data-aos-delay={index * 100}
             >
               {/* Image Container */}
               <div className="relative aspect-[16/11] overflow-hidden">

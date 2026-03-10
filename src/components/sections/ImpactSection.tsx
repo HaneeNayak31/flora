@@ -1,10 +1,10 @@
 export default function ImpactSection() {
   return (
     <section className="bg-white w-full py-16 sm:py-24 md:py-26 lg:py-30 px-6 flex flex-col items-center justify-center relative">
-      <div className="w-full max-w-[800px] mx-auto text-center flex flex-col items-center">
-        <p className="font-sans text-[12px] md:text-[14px] lg:text-[15px] text-black tracking-[0.15em] mb-10 md:mb-14 font-medium">
-          01.
-        </p>
+      <div 
+        className="w-full max-w-[800px] mx-auto text-center flex flex-col items-center"
+        data-aos="fade-up"
+      >
       
         <h2 className="font-serif text-[3rem] sm:text-[2.8rem] md:text-[3.5rem] lg:text-[5rem] leading-[0.85] text-black tracking-tight mb-10 md:mb-14">
           <span className="hidden lg:inline">make a<br/>bigger <em className="italic font-light">impact.</em></span>
